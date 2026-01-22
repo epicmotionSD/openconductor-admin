@@ -1,0 +1,38 @@
+{
+  "name": "@openconductor/admin",
+  "version": "1.0.0",
+  "description": "The Admin Panel for your Agent Business - MCP server for managing multi-project development workflows",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "openconductor-empire": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "mcp",
+    "openconductor",
+    "ai-tools",
+    "model-context-protocol"
+  ],
+  "author": "Sonnier Ventures",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "dotenv": "^17.2.3",
+    "glob": "^11.0.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.50",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
